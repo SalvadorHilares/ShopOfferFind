@@ -1,0 +1,98 @@
+[
+    {
+        "id": "70126",
+        "name": "COMBO PRESIDENCIAL",
+        "price": 89.9,
+        "description": "1 Pollo a la Brasa + Papas Fritas Familiares + Ensalada Clásica Familiar + Arroz Oriental Familiar + Cajita Mágica Brasa (incluye juguete sorpresa)",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "69974",
+        "name": "ROKYBOX",
+        "price": 33.9,
+        "description": "1 Roky´s Burger Clásica + Papas Fritas + 6 Tequeños",
+        "status": true,
+        "type": "Hamburguesa"
+    },
+    {
+        "id": "59203",
+        "name": "EL OFERTÓN",
+        "price": 60.9,
+        "description": "1 pollo a la brasa + papas fritas familiares + ensalada clásica familiar + gaseosa de 1.5L",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "57900",
+        "name": "FESTÍN PERUANO",
+        "price": 49.9,
+        "description": "1/2 pollo a la brasa + papas fritas + 4 tequeños + ensalada clásica + 2 gaseosas personales",
+        "status": true, 
+        "type": "Pollo"
+    },
+    {
+        "id": "48611",
+        "name": "PROMO PARA COMPARTIR",
+        "price": 39.9,
+        "description": "1/2 pollo + papas + ensalada + 2 gaseosas personales",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "48610",
+        "name": "PROMO 1/4 BRASA",
+        "price": 16.9,
+        "description": "1/4 POLLO A LA BRASA",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "45148",
+        "name": "PROMO MOSTRITO BRASA + GASEOSA",
+        "price": 25.9,
+        "description": "1/4 POLLO A LA BRASA + PAPAS + ARROZ ORIENTAL + GASEOSA",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "45146",
+        "name": " PROMO 1/4 BRASA + GASEOSA",
+        "price": 18.9,
+        "description": "1/4 POLLO A LA BRASA + GASEOSA PERSONAL",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "44947",
+        "name": "LOCOS POR LOS POLLOS",
+        "price": 29.9,
+        "description": "1 POLLO",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "38644",
+        "name": "PROMO PERSONAL",
+        "price": 24.9,
+        "description": "1/4 DE POLLO + PAPAS PERSONALES + ENSALADA PERSONAL + GASEOSA",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "36994",
+        "name": "MEGAROKYTO",
+        "price": 80.9,
+        "description": "1 pollo + 1/4 de pollo + papas + ensalada + 1 gaseosa 1.5L",
+        "status": true,
+        "type": "Pollo"
+    },
+    {
+        "id": "36958",
+        "name": "OFERTA 1",
+        "price": 85.9,
+        "description": "1 POLLO A LA BRASA + PAPAS FRITAS FAMILIARES + ENSALADA CLÁSICA FAMILIAR + GASEOSA 1.5 LT",
+        "status": true,
+        "type": "Pollo"
+    }
+]
