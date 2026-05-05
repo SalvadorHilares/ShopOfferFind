@@ -5,7 +5,7 @@
         "price": 89.9,
         "description": "1 Pollo a la Brasa + Papas Fritas Familiares + Ensalada Clásica Familiar + Arroz Oriental Familiar + Cajita Mágica Brasa (incluye juguete sorpresa)",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "69974",
@@ -13,7 +13,7 @@
         "price": 33.9,
         "description": "1 Roky´s Burger Clásica + Papas Fritas + 6 Tequeños",
         "status": true,
-        "type": "Hamburguesa"
+        "category": "Hamburguesa"
     },
     {
         "id": "59203",
@@ -21,7 +21,7 @@
         "price": 60.9,
         "description": "1 pollo a la brasa + papas fritas familiares + ensalada clásica familiar + gaseosa de 1.5L",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "57900",
@@ -29,7 +29,7 @@
         "price": 49.9,
         "description": "1/2 pollo a la brasa + papas fritas + 4 tequeños + ensalada clásica + 2 gaseosas personales",
         "status": true, 
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "48611",
@@ -37,7 +37,7 @@
         "price": 39.9,
         "description": "1/2 pollo + papas + ensalada + 2 gaseosas personales",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "48610",
@@ -45,7 +45,7 @@
         "price": 16.9,
         "description": "1/4 POLLO A LA BRASA",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "45148",
@@ -53,7 +53,7 @@
         "price": 25.9,
         "description": "1/4 POLLO A LA BRASA + PAPAS + ARROZ ORIENTAL + GASEOSA",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "45146",
@@ -61,7 +61,7 @@
         "price": 18.9,
         "description": "1/4 POLLO A LA BRASA + GASEOSA PERSONAL",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "44947",
@@ -69,7 +69,7 @@
         "price": 29.9,
         "description": "1 POLLO",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "38644",
@@ -77,7 +77,7 @@
         "price": 24.9,
         "description": "1/4 DE POLLO + PAPAS PERSONALES + ENSALADA PERSONAL + GASEOSA",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "36994",
@@ -85,7 +85,7 @@
         "price": 80.9,
         "description": "1 pollo + 1/4 de pollo + papas + ensalada + 1 gaseosa 1.5L",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     },
     {
         "id": "36958",
@@ -93,6 +93,6 @@
         "price": 85.9,
         "description": "1 POLLO A LA BRASA + PAPAS FRITAS FAMILIARES + ENSALADA CLÁSICA FAMILIAR + GASEOSA 1.5 LT",
         "status": true,
-        "type": "Pollo"
+        "category": "Pollo"
     }
 ]
